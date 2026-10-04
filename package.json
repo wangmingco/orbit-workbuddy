@@ -1,0 +1,13 @@
+{
+  "name": "orbit-workbuddy",
+  "version": "1.0.0",
+  "private": false,
+  "description": "ORBIT - Three.js universe explorer (WorkBuddy build)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "three": "0.185.0"
+  }
+}

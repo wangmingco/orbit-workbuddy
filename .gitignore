@@ -1,0 +1,5 @@
+node_modules/
+.build-tmp/
+.playwright-cli/
+src/generated-assets.js
+*.log

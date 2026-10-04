@@ -1,0 +1,22 @@
+ORBIT · WorkBuddy Build
+========================
+
+Copyright 2026 陈向阳 (Traceur11)
+
+本产品包含以下来源的署名信息：
+
+1. 概念参考
+   本项目是独立重写的 Three.js 宇宙漫游可视化，功能设计参考了
+   ORBIT 项目（https://github.com/ryh842487118-bot/orbit ，Apache License 2.0）。
+   本仓库代码为全新实现，未复制其源码。
+
+2. 行星纹理
+   Textures by Solar System Scope (https://www.solarsystemscope.com/textures/),
+   licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)。
+   详见 assets/CREDITS.md。
+
+3. Three.js
+   three.js r185, MIT License。详见 assets/THREE-LICENSE.txt。
+
+4. 天气数据
+   Open-Meteo API (https://open-meteo.com/)，CC BY 4.0，运行时按需联网获取。
